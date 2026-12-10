@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Auto End Call</string>
+    <string name="intro">Automatically hangs up any phone call (incoming or outgoing) after the number of minutes you choose.</string>
+    <string name="minutes_label">End calls after (minutes)</string>
+    <string name="save">Save</string>
+    <string name="warn_label">Vibrate 30 seconds before hanging up</string>
+    <string name="enable_label">Auto end calls</string>
+    <string name="status_on">ON – calls will be ended after %1$d minute(s).</string>
+    <string name="status_off">OFF – calls will not be ended.</string>
+    <string name="minutes_error">Enter a number from 1 to 600</string>
+    <string name="saved">Saved: %1$d minute(s)</string>
+    <string name="perm_denied">Phone permissions are needed to detect and end calls.</string>
+
+    <string name="channel_name">Call timer</string>
+    <string name="notif_idle">Watching calls – limit %1$d min</string>
+    <string name="notif_counting">Call will be ended at %1$s</string>
+    <string name="notif_ended">Call ended by time limit</string>
+    <string name="notif_failed">Could not end the call on this phone</string>
+    <string name="notif_no_perm">Missing permission to end calls</string>
+</resources>
